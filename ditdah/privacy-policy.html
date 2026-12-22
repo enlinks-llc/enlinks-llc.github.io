@@ -12,7 +12,7 @@ h3 { margin-top: 1.5em; }
 hr { margin: 2em 0; border: none; border-top: 1px solid #ccc; }
 ul { padding-left: 1.5em; }
 li { margin-bottom: 0.3em; }
-.updated { color: #888; font-size: 0.9em; }
+.updated { color: #666; font-size: 0.9em; }
 a { color: #0066cc; }
 </style>
 </head>
@@ -22,89 +22,53 @@ a { color: #0066cc; }
 <nav><a href="#ja">日本語</a> | <a href="#en">English</a> | <a href="/ditdah/support">Support</a></nav>
 <hr>
 <h2 id="ja">日本語</h2>
-<p>今回の改訂で、練習機能の改善に向けた任意の利用状況分析を追加しました。対応版のアプリ内でご案内し、参加を選んだ場合に限り、分析用の情報を Google に送信します。</p>
-<h3>アプリについて</h3>
-<p>ditdah（以下「本アプリ」）は、合同会社エン・リンクス（以下「当社」）が提供するモールス符号学習アプリです。</p>
-<h3>本アプリが扱う情報</h3>
-<p>本アプリは、次の情報をお使いの端末の中に保存します。</p>
-<ul>
-<li>設定（速さ、トーンの高さ、背景ノイズ、打鍵の方式、通知の時刻など）</li>
-<li>学習の記録（練習した日時、出題と回答、正誤、反応時間、練習したときの速さの設定、各レベルの進み具合など）</li>
-<li>プレミアムの購入状態</li>
-</ul>
-<p>アプリの設定と個々の出題・回答の履歴は端末に保存します。利用状況の分析に参加しても、過去の履歴をまとめて送信したり、回答の文章、打鍵列、音声を分析用に送ったりすることはありません。</p>
+<p>合同会社エン・リンクスは、ditdah の設定、練習履歴、購入状態をお使いの端末に保存します。</p>
 <h3>利用状況の分析（任意）</h3>
-<p>本機能を搭載したバージョンでは、初回の案内または設定画面で「利用状況の分析に協力」を選んだ場合に、Google LLC が提供する Google Analytics for Firebase を使います。初期状態はオフです。参加しなくてもすべての練習・購入機能を同じ条件で利用できます。</p>
-<p>当社は、練習のどこで利用者が離れるか、後日また練習したか、新機能が役立ったかを調べ、難易度、練習の長さ、操作方法を改善します。このために以下の情報を Google に送信し、当社が分析します。</p>
+<p>練習内容や使い勝手の改善のため、Google Analytics for Firebase を使用します。<strong>アプリ内で同意した場合に限り</strong>、次の情報を暗号化して Google LLC に送信します。初期設定はオフで、参加しなくても利用できる機能は変わりません。</p>
 <ul>
-<li>初回案内の進み具合、機能の表示・使用、練習モード、レベル、回答ごとの正誤、問題数、正解数、合格、購入ボタンの操作</li>
-<li>起動、利用日時・時間、アプリのバージョン、端末の種類、OS、言語、アプリのインスタンス識別子など、SDK が処理する利用・端末情報</li>
-<li>通信時の IP アドレスから推定されるおおよその地域、ストア連携により自動記録される場合がある購入情報（商品、金額、通貨など）</li>
+<li>機能の利用状況、練習の進み具合や正誤、購入に関する情報</li>
+<li>アプリのインスタンス識別子、端末・アプリの情報、IP アドレスから推定したおおよその地域</li>
 </ul>
-<p>端末の GPS による位置情報は取得しません。広告配信や広告のパーソナライズには利用せず、データを販売しません。Google による処理は国外で行われる場合があります。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のデータ利用について</a>と<a href="https://policies.google.com/privacy?hl=ja">プライバシーポリシー</a>をご覧ください。</p>
-<h3>分析の停止・保存期間</h3>
-<p>設定画面の「利用状況の分析に協力」をオフにすると、新たな分析データの収集が止まり、端末内の分析用データがリセットされます。練習履歴はそのまま残ります。練習履歴の消去と分析の停止は別の操作です。</p>
-<p>Google Analytics のデータ探索用に、イベントデータは2か月、ユーザーデータは最後の利用から14か月保持します。新たな利用ごとにユーザーデータの保持期間は更新されます。集計済みの標準レポートにはこの期間が適用されません。分析の停止、履歴の消去、アンインストールで送信済みの情報が直ちに削除されるわけではありません。データに関するご相談は下記の窓口へお寄せください。</p>
-<h3>購入について</h3>
-<p>プレミアムの購入は、iOS では Apple の App Store、Android では Google Play が処理します。お支払い情報は各ストアが取り扱い、当社は受け取りません。本アプリは購入の開始と購入状態の確認のため、利用中のストアと通信し、購入した商品と取引状態を受け取ります。お支払い情報の取扱いについては、各ストアのプライバシーポリシーをご確認ください。</p>
-<h3>端末の機能の利用について</h3>
+<p>回答文、打鍵列、音声は分析に使いません。データの販売や広告利用は行いません。Google が国外でデータを処理する場合があります。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のデータの取り扱い</a></p>
+<h3>分析の停止とデータの削除</h3>
 <ul>
-<li>読み上げ（画面を見ない聞き取り）には、端末の音声合成機能を使います。音声合成の動作は、端末で選ばれている音声合成サービスの提供者の定めによります。</li>
-<li>練習の通知は、端末の中で予約して表示します。当社のサーバーを使いません。</li>
+<li><strong>分析を止める</strong>には、設定で「利用状況の分析に協力」をオフにします。練習履歴は残ります。</li>
+<li><strong>端末の練習履歴を消す</strong>には、「スコア履歴」から「全スコアを削除」を選びます。</li>
 </ul>
-<h3>特定商取引法に基づく表記</h3>
-<ul>
-<li><strong>事業者名</strong>: 合同会社エン・リンクス</li>
-<li><strong>所在地</strong>: 鹿児島県鹿児島市船津町1-11-3F</li>
-<li><strong>メールアドレス</strong>: <a href="mailto:support@seibishi-online.com">support@seibishi-online.com</a></li>
-<li><strong>代表者・電話番号</strong>: ご請求があれば遅滞なく開示いたします。</li>
-</ul>
-<h3>お問い合わせ</h3>
-<p>本ポリシーや本アプリに関するお問い合わせは、上記メールアドレスまでご連絡ください。お問い合わせ時に利用者が送信したメールアドレスと内容は、回答のために取り扱い、回答以外の目的には利用しません（法令に基づく場合を除きます）。</p>
+<p>どちらの操作でも送信済みのデータは削除されません。Google Analytics での保持期間はイベントデータが2か月、ユーザーデータが最終利用から14か月です。集計済みレポートは対象外です。削除のご相談は下記までご連絡ください。</p>
+<h3>購入と読み上げ</h3>
+<p>決済は App Store または Google Play が処理します。当社は購入状態を確認しますが、カード情報は受け取りません。読み上げには端末で選択した音声合成サービスを使います。</p>
 <h3>ポリシーの変更</h3>
-<p>本ポリシーは、必要に応じて改訂することがあります。改訂した場合は、本ページに掲載します。利用目的を変更する場合や、情報の送信を始める場合は、あらかじめ本ページとアプリの中でお知らせします。</p>
+<p>改訂版は本ページに掲載します。重要な変更は、内容に応じた方法で事前にお知らせします。</p>
+<h3>お問い合わせ・特定商取引法に基づく表記</h3>
+<p>合同会社エン・リンクス（鹿児島県鹿児島市船津町1-11-3F）<br />
+<a href="mailto:support@seibishi-online.com" class="email">support@seibishi-online.com</a><br />
+代表者名・電話番号はご請求に応じて遅滞なく開示します。お問い合わせの際の連絡先と内容は、ご相談への対応に使用します。</p>
 <hr />
+<section lang="en">
 <h2 id="en">English</h2>
-<p>This revision adds optional usage analytics to improve practice features. Versions that support analytics will explain it in the app and send analytics data to Google only if you opt in.</p>
-<h3>About the App</h3>
-<p>ditdah (the “App”) is a Morse code training application provided by En-Links LLC (the “Company”).</p>
-<h3>Information the App Handles</h3>
-<p>The App stores the following on your device:</p>
-<ul>
-<li>Settings (speed, tone pitch, background noise, keying mode, reminder time, and so on)</li>
-<li>Learning records (when you practised, the prompts and your answers, whether they were right, response times, the speed settings you practised at, your progress through each level, and so on)</li>
-<li>Whether Premium has been purchased</li>
-</ul>
-<p>Settings and individual question and answer histories are stored on your device. Participating in analytics does not upload past records, answer text, key sequences or audio for analysis.</p>
+<p>En-Links LLC stores your ditdah settings, practice history and purchase status on your device.</p>
 <h3>Optional usage analytics</h3>
-<p>In versions that offer this feature, we use Google Analytics for Firebase, provided by Google LLC, if you choose “Share usage analytics” at the initial prompt or in Settings. It is off by default. Declining does not affect access to practice or purchases.</p>
-<p>We use analytics to see where learners stop, whether they return to practise and how new features are used. This helps us adjust difficulty, session length and navigation. The following information is sent to Google for our analysis:</p>
+<p>We use Google Analytics for Firebase to improve lessons and usability. <strong>Only if you opt in through the app</strong> will we send the following data to Google LLC over an encrypted connection. Analytics is off by default. Declining does not affect access to any feature.</p>
 <ul>
-<li>Tutorial progress, features opened and used, practice mode, level, whether each answer was correct, question and correct answer counts, passes and taps on the purchase button</li>
-<li>SDK usage and device information such as app launches, event times, engagement duration, app version, device type, operating system, language and app instance identifiers</li>
-<li>Approximate region inferred from the IP address used for the connection, and purchase events that store integrations may record automatically, including product, amount and currency</li>
+<li>Feature usage, practice progress, whether answers are correct, and purchase information</li>
+<li>App instance ID, device and app information, and approximate region inferred from your IP address</li>
 </ul>
-<p>We do not access GPS location, use these data for advertising or ad personalization, or sell the data. Google may process data outside your country. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-<h3>Stopping analytics and data retention</h3>
-<p>Turn off “Share usage analytics” in Settings to stop new analytics collection and reset local analytics data. This keeps your practice history. Clearing practice history and disabling analytics are separate actions.</p>
-<p>For Google Analytics explorations, event data is retained for two months and user data for 14 months after the last activity. Each new activity resets the user retention period. These limits do not apply to aggregated standard reports. Turning off analytics, clearing practice history or uninstalling does not immediately delete data already sent. Contact us below with questions about your data.</p>
-<h3>Purchases</h3>
-<p>Premium purchases are processed by Apple’s App Store on iOS and Google Play on Android. The applicable store handles payment information; the Company does not receive it. The App communicates with that store to start a purchase and check its status, and receives the purchased product and transaction status. For payment data handling, please see the applicable store’s privacy policy.</p>
-<h3>Device Features</h3>
+<p>We exclude answer text, key sequences and audio from analytics. We do not sell data or use it for advertising. Google may process data outside your country. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a></p>
+<h3>Stopping analytics and deleting data</h3>
 <ul>
-<li>Read-aloud (listening without the screen) uses your device’s text-to-speech feature. How text-to-speech works is governed by the provider of the speech service selected on your device.</li>
-<li>Practice reminders are scheduled and shown on your device. They do not use the Company’s servers.</li>
+<li><strong>To stop analytics</strong>, turn off “Share usage analytics” in Settings. Your practice history stays on your device.</li>
+<li><strong>To erase local practice history</strong>, select “Clear all scores” in Score History.</li>
 </ul>
-<h3>Company Information</h3>
-<ul>
-<li><strong>Company</strong>: En-Links LLC (合同会社エン・リンクス)</li>
-<li><strong>Address</strong>: 1-11-3F Funatsu-cho, Kagoshima-shi, Kagoshima, Japan</li>
-<li><strong>Email</strong>: <a href="mailto:support@seibishi-online.com">support@seibishi-online.com</a></li>
-<li><strong>Representative and phone</strong>: Available upon request without delay.</li>
-</ul>
-<h3>Contact</h3>
-<p>For questions about this policy or the App, please contact us at the email address above. The Company uses the email address and message you provide only to respond, except where required by law.</p>
-<h3>Changes to This Policy</h3>
-<p>This policy may be revised as needed. Any revision will be posted on this page. Before the purposes of use change, or before any sending of information begins, the Company will announce it on this page and in the App.</p>
+<p>Neither action deletes data already sent. Google Analytics retains event data for two months and user data for 14 months after your last activity. These periods do not apply to aggregated reports. For deletion requests, contact us below.</p>
+<h3>Purchases and text-to-speech</h3>
+<p>The App Store or Google Play processes payments. We verify purchase status and do not receive card details. Read-aloud uses the text-to-speech service selected on your device.</p>
+<h3>Policy changes</h3>
+<p>We publish revisions on this page. We will give advance notice of material changes in a way appropriate to the change.</p>
+<h3>Contact and company information</h3>
+<p>En-Links LLC, 1-11-3F Funatsu-cho, Kagoshima-shi, Kagoshima, Japan<br />
+<a href="mailto:support@seibishi-online.com" class="email">support@seibishi-online.com</a><br />
+We provide the representative’s name and phone number promptly upon request. We use your contact details and message to respond to your inquiry.</p>
+</section>
 </body>
 </html>
